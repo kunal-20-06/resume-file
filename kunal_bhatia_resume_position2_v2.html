@@ -1,0 +1,888 @@
+
+<!-- saved from url=(0073)file:///Users/kunalbhatia/Downloads/kunal_bhatia_resume_position2_v2.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  .resume {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-text-primary);
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0.5rem 0 2rem;
+  }
+
+  .header {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 24px;
+    align-items: center;
+    padding: 1.2rem 1.2rem 1.2rem;
+    border-bottom: 1px solid var(--color-border-tertiary);
+  }
+
+  .photo-wrap {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--color-border-secondary);
+    flex-shrink: 0;
+  }
+
+  .photo-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+  }
+
+  .header-text h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.2px;
+    color: var(--color-text-primary);
+    line-height: 1.2;
+  }
+
+  .header-text .title {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+    margin-top: 4px;
+    margin-bottom: 10px;
+  }
+
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    font-size: 11.5px;
+    color: var(--color-text-secondary);
+  }
+
+  .contact-row a { color: var(--color-text-secondary); text-decoration: none; }
+  .contact-row a:hover { color: var(--color-text-primary); }
+  .contact-row span { display: flex; align-items: center; gap: 4px; }
+
+  .body {
+    display: grid;
+    grid-template-columns: 275px 1fr;
+    gap: 0;
+  }
+
+  .sidebar {
+    padding: 1rem 1rem 1rem 1rem;
+    border-right: 0.25px solid var(--color-border-tertiary);
+    min-width: 0;
+  }
+
+  .main {
+    padding: 1.2rem 1.2rem;
+    min-width: 0;
+  }
+
+  .s-section { margin-bottom: 1.4rem; }
+
+  .s-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-text-tertiary);
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    border-bottom: 0.5px solid var(--color-border-tertiary);
+  }
+
+  .skill-group { margin-bottom: 9px; }
+
+  .skill-group-title {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    margin-bottom: 3px;
+  }
+
+  .skill-list {
+    font-size: 11px;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+  }
+
+  .tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .tag {
+    font-size: 10.5px;
+    color: var(--color-text-secondary);
+    background: var(--color-background-secondary);
+    border: 0.5px solid var(--color-border-tertiary);
+    border-radius: 4px;
+    padding: 2px 6px;
+    line-height: 1.5;
+  }
+
+  .advisory-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+  }
+
+  .advisory-box {
+    border: 0.5px solid var(--color-border-tertiary);
+    border-radius: 6px;
+    padding: 6px 7px;
+    background: var(--color-background-secondary);
+  }
+
+  .advisory-box-name {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    line-height: 1.3;
+  }
+
+  .advisory-box-role {
+    font-size: 10px;
+    color: var(--color-text-tertiary);
+    line-height: 1.4;
+    margin-top: 1px;
+  }
+
+  .links-col {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .link-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    padding: 5px 8px;
+    border: 0.5px solid var(--color-border-tertiary);
+    border-radius: 6px;
+    background: var(--color-background-secondary);
+    transition: background 0.15s;
+  }
+
+  .link-btn:hover { background: var(--color-background-tertiary); color: var(--color-text-primary); }
+
+  .edu-item { margin-bottom: 9px; }
+  .edu-degree { font-size: 11.5px; font-weight: 500; color: var(--color-text-primary); }
+  .edu-school { font-size: 11px; color: var(--color-text-secondary); }
+  .edu-year { font-size: 10px; color: var(--color-text-tertiary); }
+
+  .m-section { margin-bottom: 1.4rem; }
+
+  .m-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-text-tertiary);
+    margin-bottom: 6px;
+    padding-bottom: 4px;
+    border-bottom: 0.5px solid var(--color-border-tertiary);
+  }
+
+  .summary-text {
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: var(--color-text-secondary);
+  }
+
+  .summary-text strong { color: var(--color-text-primary); font-weight: 550; }
+
+  .job {
+    margin-bottom: 1.2rem;
+    padding-bottom: 1.2rem;
+    border-bottom: 0.5px solid var(--color-border-tertiary);
+  }
+
+  .job:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 1px;
+  }
+
+  .job-title { font-size: 13px; font-weight: 600; color: var(--color-text-primary); }
+  .job-date { font-size: 10.5px; color: var(--color-text-tertiary); white-space: nowrap; padding-top: 2px; }
+  .job-company { font-size: 11.5px; font-weight: 400; color: var(--color-text-secondary); margin-bottom: 7px; }
+
+  .job-bullets { list-style: none; padding: 0; }
+
+  .job-bullets li {
+    font-size: 12px;
+    color: var(--color-text-secondary);
+    line-height: 1.75;
+    padding-left: 11px;
+    position: relative;
+    margin-bottom: 7px;
+  }
+
+  .job-bullets li::before {
+    content: ' ';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 3.5px;
+    height: 3.5px;
+    border-radius: 50%;
+    background: var(--color-border-secondary);
+  }
+
+  .stat-inline { color: var(--color-text-primary); font-weight: 600; }
+
+  .metrics-row { display: flex; gap: 6px; margin-bottom: 8px; flex-wrap: wrap; }
+
+  .metric-pill {
+    font-size: 10.5px;
+    font-weight: 500;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: var(--color-background-secondary);
+    color: var(--color-text-secondary);
+    border: 0.5px solid var(--color-border-tertiary);
+  }
+
+  .print-btn {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    background: var(--color-background-primary);
+    border: 0.5px solid var(--color-border-secondary);
+    border-radius: var(--border-radius-md);
+    padding: 7px 14px;
+    font-size: 12px;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .print-btn:hover { background: var(--color-background-secondary); }
+
+  @media print {
+    .print-btn { display: none; }
+    .resume { padding: 0; }
+  }
+</style>
+
+</head><body><h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Resume of Kunal Bhatia targeting Senior Director of Marketing at Position2</h2>
+
+<div class="resume">
+
+  <div class="header">
+    <div class="photo-wrap" style="background: var(--color-background-secondary); overflow: hidden; border-radius: 18px;">
+  <img src="./kunal_bhatia_resume_position2_v2_files/Component 1.png" alt="Kunal Bhatia" style="
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    " onerror="this.parentNode.style.background=&#39;var(--color-background-secondary)&#39;;this.style.display=&#39;none&#39;">
+</div>
+    <div class="header-text">
+      <h1>Kunal Bhatia</h1>
+      <div class="title">Senior Director, Marketing &amp; Product Marketing</div>
+      <div class="contact-row">
+        <span><i class="ti ti-map-pin" aria-hidden="true"></i> Bengaluru, India</span>
+        <span><i class="ti ti-phone" aria-hidden="true"></i> +91 80774 42127</span>
+        <span><i class="ti ti-mail" aria-hidden="true"></i> <a href="mailto:kunal20bhatia06@gmail.com">kunal20bhatia06@gmail.com</a></span>
+        <span><i class="ti ti-brand-linkedin" aria-hidden="true"></i> <a href="https://linkedin.com/in/kunal20bhatia06" target="_blank">linkedin.com/in/kunal20bhatia06</a></span>
+        <span><i class="ti ti-world" aria-hidden="true"></i> <a href="https://kunal-20-06.github.io/Kunal_Resume/" target="_blank">Portfolio</a></span>
+        <span><i class="ti ti-file-text" aria-hidden="true"></i> <a href="https://www.notion.so/Kunal-Bhatia-Cover-Letter-01878f911e3d44a9afff2b9b71c042c8" target="_blank">Cover letter</a></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="body">
+
+    <div class="sidebar">
+
+      <style>
+  .skill-group {
+    margin-bottom: 10px;
+  }
+
+  .skill-group-name {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 5px;
+    line-height: 1.1;
+  }
+
+  .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 5px;
+    border-radius: 10px;
+    background: #E8F1FC;
+    border: 1px solid #C8DCF7;
+    color: #174A84;
+    font-size: 10.5px;
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+  }
+</style>
+
+<div class="s-section">
+  <div class="s-label">Core expertise</div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">Product marketing &amp; GTM</div>
+    <div class="skill-tags">
+      <span class="tag">Positioning &amp; messaging</span>
+      <span class="tag">GTM strategy</span>
+      <span class="tag">Offering launches</span>
+      <span class="tag">Sales enablement</span>
+      <span class="tag">Competitive intel</span>
+      <span class="tag">Win/loss analysis</span>
+      <span class="tag">Brand storytelling</span>
+      <span class="tag">Product launches</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">ABM &amp; demand generation</div>
+    <div class="skill-tags">
+      <span class="tag">ABM programs</span>
+      <span class="tag">Enterprise pipeline</span>
+      <span class="tag">ICP definition</span>
+      <span class="tag">Integrated campaigns</span>
+      <span class="tag">Audience insight</span>
+      <span class="tag">Programmatic ads</span>
+      <span class="tag">Performance marketing</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">Growth &amp; retention</div>
+    <div class="skill-tags">
+      <span class="tag">Lifecycle marketing</span>
+      <span class="tag">CRM &amp; CLM automation</span>
+      <span class="tag">LTV optimization</span>
+      <span class="tag">Customer retention</span>
+      <span class="tag">Product-led growth</span>
+      <span class="tag">Acquisition &amp; growth</span>
+      <span class="tag">Gamification</span>
+      <span class="tag">Engagement mechanics</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">Analytics &amp; experimentation</div>
+    <div class="skill-tags">
+      <span class="tag">Funnel optimization</span>
+      <span class="tag">A/B experimentation</span>
+      <span class="tag">CRO</span>
+      <span class="tag">User behaviour analytics</span>
+      <span class="tag">Journey analysis</span>
+      <span class="tag">Data-driven decisions</span>
+      <span class="tag">Financial forecasting</span>
+      <span class="tag">Cohort modeling</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">Brand &amp; content</div>
+    <div class="skill-tags">
+      <span class="tag">Community building</span>
+      <span class="tag">Brand building</span>
+      <span class="tag">Content strategy</span>
+      <span class="tag">Social media marketing</span>
+      <span class="tag">User engagement</span>
+      <span class="tag">Creative marketing</span>
+      <span class="tag">Brand storytelling</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">AI &amp; tech-enabled marketing</div>
+    <div class="skill-tags">
+      <span class="tag">Personalization engines</span>
+      <span class="tag">Generative AI</span>
+      <span class="tag">Engagement automation</span>
+      <span class="tag">AI-driven SEO</span>
+      <span class="tag">Predictive segmentation</span>
+      <span class="tag">Cohort analysis</span>
+      <span class="tag">UX/UI enhancement</span>
+      <span class="tag">Wireframes &amp; heatmaps</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">Strategy &amp; leadership</div>
+    <div class="skill-tags">
+      <span class="tag">Strategic planning</span>
+      <span class="tag">Agile execution</span>
+      <span class="tag">Resource allocation</span>
+      <span class="tag">Project management</span>
+      <span class="tag">Problem solving</span>
+      <span class="tag">Customer-centric mindset</span>
+      <span class="tag">Communication &amp; influence</span>
+    </div>
+  </div>
+
+</div>
+
+      <div class="s-section">
+  <div class="s-label">Tools &amp; platforms</div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">CRM &amp; lifecycle</div>
+    <div class="skill-tags">
+      <span class="tag">MoEngage</span>
+      <span class="tag">Clevertap</span>
+      <span class="tag">WebEngage</span>
+      <span class="tag">HubSpot</span>
+      <span class="tag">Braze</span>
+      <span class="tag">Salesforce CRM</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">Analytics</div>
+    <div class="skill-tags">
+      <span class="tag">Mixpanel</span>
+      <span class="tag">GA4</span>
+      <span class="tag">Looker Studio</span>
+      <span class="tag">Tableau</span>
+      <span class="tag">SQL</span>
+      <span class="tag">Excel</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">Paid media</div>
+    <div class="skill-tags">
+      <span class="tag">Meta Ads</span>
+      <span class="tag">Google Ads</span>
+      <span class="tag">LinkedIn Ads</span>
+      <span class="tag">YouTube Ads</span>
+      <span class="tag">SEM</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">AI tools</div>
+    <div class="skill-tags">
+      <span class="tag">ChatGPT</span>
+      <span class="tag">Claude</span>
+      <span class="tag">Gemini</span>
+      <span class="tag">AI segmentation</span>
+      <span class="tag">AI content workflows</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">Product &amp; collaboration</div>
+    <div class="skill-tags">
+      <span class="tag">Jira</span>
+      <span class="tag">Confluence</span>
+      <span class="tag">Notion</span>
+      <span class="tag">Figma</span>
+      <span class="tag">Miro</span>
+      <span class="tag">GTM</span>
+      <span class="tag">Zapier</span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-name">SEO &amp; market research</div>
+    <div class="skill-tags">
+      <span class="tag">SEO / AIO</span>
+      <span class="tag">SEM</span>
+      <span class="tag">Competitor research</span>
+      <span class="tag">Market research</span>
+      <span class="tag">Audience segmentation</span>
+    </div>
+  </div>
+
+</div>
+
+      <style>
+  .advisory-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .advisory-box {
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 8px 8px;
+    background: #FAFAFA;
+  }
+
+  .advisory-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 3px;
+    margin-bottom: 6px;
+  }
+
+  .advisory-box-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111827;
+    line-height: 1.2;
+  }
+
+  .advisory-box-role {
+    font-size: 12px;
+    font-weight: 500;
+    color: #2563EB;
+    margin-top: 2px;
+  }
+
+  .advisory-box-tenure {
+    font-size: 12px;
+    color: #6B7280;
+    white-space: nowrap;
+    padding-top: 2px;
+  }
+
+  .advisory-points {
+    margin-top: 10px;
+    padding-left: 15px;
+  }
+
+  .advisory-points li {
+    font-size: 12px;
+    line-height: 1.3;
+    color: #374151;
+    margin-bottom: 4px;
+  }
+</style>
+
+<div class="s-section">
+  <div class="s-label">Advisory &amp; consulting</div>
+
+  <div class="advisory-grid">
+
+    <div class="advisory-box">
+      <div class="advisory-header">
+        <div>
+          <div class="advisory-box-name">ZeltaTech Labs</div>
+          <div class="advisory-box-role">Senior Growth Consultant</div>
+        </div>
+        <div class="advisory-box-tenure">2023 – 2025</div>
+      </div>
+
+      <ul class="advisory-points">
+        <li>Built lifecycle and retention systems for crypto and algo-investing products</li>
+        <li>Improved free-to-paid conversion through affiliate and funnel optimization</li>
+      </ul>
+    </div>
+
+    <div class="advisory-box">
+      <div class="advisory-header">
+        <div>
+          <div class="advisory-box-name">Airavat.io</div>
+          <div class="advisory-box-role">GTM Advisor &amp; Mentor</div>
+        </div>
+        <div class="advisory-box-tenure">2022 – 2024</div>
+      </div>
+
+      <ul class="advisory-points">
+        <li>Advised on B2B SaaS GTM motion, onboarding journeys, and positioning</li>
+        <li>Created acquisition and activation playbooks for early-stage scale-up</li>
+      </ul>
+    </div>
+
+    <div class="advisory-box">
+      <div class="advisory-header">
+        <div>
+          <div class="advisory-box-name">MetroRide</div>
+          <div class="advisory-box-role">Growth Strategy Advisor</div>
+        </div>
+        <div class="advisory-box-tenure">2021 – 2022</div>
+      </div>
+
+      <ul class="advisory-points">
+        <li>Worked on hyperlocal acquisition and rider retention strategy</li>
+        <li>Designed referral and engagement systems to improve repeat usage</li>
+      </ul>
+    </div>
+
+    <div class="advisory-box">
+      <div class="advisory-header">
+        <div>
+          <div class="advisory-box-name">RideAlly</div>
+          <div class="advisory-box-role">Growth &amp; Product Consultant</div>
+        </div>
+        <div class="advisory-box-tenure">2020 – 2022</div>
+      </div>
+
+      <ul class="advisory-points">
+        <li>Defined product-led onboarding and retention journeys</li>
+        <li>Supported GTM strategy and customer acquisition experiments</li>
+      </ul>
+    </div>
+
+    <div class="advisory-box">
+      <div class="advisory-header">
+        <div>
+          <div class="advisory-box-name">Quiz365</div>
+          <div class="advisory-box-role">Growth Marketing Consultant</div>
+        </div>
+        <div class="advisory-box-tenure">2018 – 2019</div>
+      </div>
+
+      <ul class="advisory-points">
+        <li>Built engagement campaigns and gamified growth loops</li>
+        <li>Worked on acquisition strategy and retention-led monetization</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+      <div class="s-section">
+        <div class="s-label">Education</div>
+        <div class="edu-item">
+          <div class="edu-degree">MBA, Marketing &amp; Data Analytics</div>
+          <div class="edu-school">NIT Tiruchirappalli</div>
+          <div class="edu-year">2015 – 2017</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">B.Tech, Electrical &amp; Electronics</div>
+          <div class="edu-school">Graphic Era University, Dehradun</div>
+          <div class="edu-year">2011 – 2015</div>
+        </div>
+      </div>
+
+      <div class="s-section">
+        <div class="s-label">Domains</div>
+        <div class="tag-cloud">
+          <span class="tag">Fintech</span>
+          <span class="tag">Payments</span>
+          <span class="tag">B2B2C</span>
+          <span class="tag">Consumer-tech</span>
+          <span class="tag">Gaming</span>
+          <span class="tag">Creator economy</span>
+          <span class="tag">Mobility</span>
+          <span class="tag">AI platforms</span>
+          <span class="tag">Crypto &amp; Trading</span>
+          <span class="tag">Enterprise tech</span>
+        </div>
+      </div>
+
+      <style>
+  .links-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .link-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 10px;
+    border-radius: 10px;
+    background: #E8F1FC;
+    border: 1px solid #C8DCF7;
+    color: #174A84;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.2s ease;
+  }
+
+  .link-btn:hover {
+    background: #DCEBFD;
+    border-color: #AFCDF6;
+    transform: translateY(-1px);
+  }
+
+  .link-btn i {
+    font-size: 14px;
+  }
+</style>
+
+<div class="s-section">
+  <div class="s-label">Documents</div>
+
+  <div class="links-col">
+
+    <a class="link-btn" href="https://kunal-20-06.github.io/Kunal_Resume/" target="_blank">
+      <i class="ti ti-id-badge" aria-hidden="true"></i>
+      <span>Portfolio</span>
+    </a>
+
+    <a class="link-btn" href="https://kunal-gamebeard.my.canva.site/growth-retention-portfolio" target="_blank">
+      <i class="ti ti-bulb" aria-hidden="true"></i>
+      <span>Creative Campaigns</span>
+    </a>
+
+    <a class="link-btn" href="https://www.notion.so/Kunal-Bhatia-Cover-Letter-01878f911e3d44a9afff2b9b71c042c8" target="_blank">
+      <i class="ti ti-file-text" aria-hidden="true"></i>
+      <span>Cover Letter</span>
+    </a>
+
+    <a class="link-btn" href="https://linkedin.com/in/kunal20bhatia06" target="_blank">
+      <i class="ti ti-brand-linkedin" aria-hidden="true"></i>
+      <span>LinkedIn</span>
+    </a>
+
+  </div>
+</div>
+
+    </div>
+
+    <div class="main">
+
+      <div class="m-section">
+        <div class="m-label">Profile</div>
+        <p class="summary-text">Marketing and growth leader with 11+ years of experience building acquisition, retention, monetization, and GTM systems across fintech, consumer-tech, gaming, mobility, and emerging technology businesses. Built and operated growth engines, with strong track record owning <strong>brand narrative, product marketing, ABM, and full-funnel demand generation</strong> for fast-growth businesses. Direct experience with AI-assisted marketing workflows, enterprise CRM at Paytm scale, and GTM launch execution across multiple product lines with hands on expertise in performance marketing, lifecycle automation, SEO, influencer ecosystems, creator-led distribution, and B2B2C growth channels. Comfortable in agency environments, having led integrated campaigns for brands including Discovery+, Xiaomi, Myntra, and Budweiser.</p>
+      </div>
+
+      <div class="m-section">
+        <div class="m-label">Experience</div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Associate Director, Growth &amp; Retention Marketing</div>
+            <div class="job-date">Nov 2024 – present</div>
+          </div>
+          <div class="job-company">Multipl Fintech Solutions, Bengaluru</div>
+          <div class="metrics-row">
+            <span class="metric-pill">ARPU +39%</span>
+            <span class="metric-pill">Install-to-goal 8.7% → 23.2%</span>
+            <span class="metric-pill">Repeat investment +52%</span>
+            <span class="metric-pill">90-day churn -12%</span>
+          </div>
+          <ul class="job-bullets">
+            <li>Own GTM strategy, brand narrative, and product marketing for a B2B2C goal-based investing platform. Built positioning frameworks connecting financial wellness to aspirational consumer behavior.</li>
+            <li>Led end-to-end launch execution for "Spendvesting" and reward-linked investing products, including messaging frameworks, sales enablement collateral, and cross-functional activation.</li>
+            <li>Built ABM-style segmentation across Conservative, Moderate, Growth, and Aggressive investor personas, improving KYC completion and first-investment conversion.</li>
+            <li>Architected integrated campaigns spanning CRM, paid media, influencer, OOH, events, and creator partnerships (TVF, Girliyapa), generating <span class="stat-inline">10,000+ installs</span> and improving 90-day retention by <span class="stat-inline">24%</span>.</li>
+            <li>Executed guerrilla GTM activation at Global Fintech Fest 2025 capturing <span class="stat-inline">4,500+ high-value leads</span> and <span class="stat-inline">2,800+ verified prospects</span>, earning ET BFSI coverage and a 90% web traffic spike.</li>
+            <li>Managed quarterly experimentation roadmap of <span class="stat-inline">15+ structured growth experiments</span> across onboarding, retention, upsell, and brand redemption journeys.</li>
+            <li>Built AI-assisted segmentation workflows using app behavior signals, category affinity mapping, and predictive engagement modeling. Achieved <span class="stat-inline">3.8x higher CTR</span> via WhatsApp Business API versus push notifications.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Senior Manager, Central Growth &amp; Insights</div>
+            <div class="job-date">Oct 2022 – Oct 2024</div>
+          </div>
+          <div class="job-company">Paytm, Bengaluru</div>
+          <div class="metrics-row">
+            <span class="metric-pill">UPI share 12.9% → 14.7%</span>
+            <span class="metric-pill">Daily signups 35k → 60k</span>
+            <span class="metric-pill">KYC completion 18.5% → 34.8%</span>
+          </div>
+          <ul class="job-bullets">
+            <li>Led lifecycle and CRM strategy across Paytm UPI, Money, Lending, Travel, Utilities, and Insurance at enterprise scale. Contributed to <span class="stat-inline">160 Cr monthly UPI transactions worth ₹2.67 trillion</span>.</li>
+            <li>Defined ICP-level segmentation across Credit Card Bill Pay, Lending, and Wealth using transaction frequency, ticket size, and repayment behavior, then built targeted demand programs for each cohort.</li>
+            <li>Managed outbound campaigns across push, WhatsApp, SMS, email, and in-app channels coordinated with compliance, product, and business teams across multiple BUs.</li>
+            <li>Built centralized KPI governance dashboards tracking MAU, transaction depth, funnel conversion, churn, and ARPU for leadership and AOP planning.</li>
+            <li>Drove <span class="stat-inline">9,000+ daily flight bookings</span> and <span class="stat-inline">₹7 Cr+ daily flight transaction value</span> through pricing communication, reward journeys, and category personalization.</li>
+          <li>Contributed to <span class="stat-inline">₹736.4 Cr monthly credit card remittance volume </span> by improving cross-sell journeys and personalized bill payment communication systems.</li><li>Build the UPI days retention campaign that lead to record-breaking <span class="stat-inline">160 Cr monthly UPI transactions worth ₹2.67 trillion</span> by improving transaction retention, behavioral targeting, and engagement frequency.</li><li>Increased <span class="stat-inline">rent payment engagement by 6.8%</span> Month on Month and <span class="stat-inline">DTH/Broadband transactions by 21%</span> through contextual campaigns during high-intent windows including salary days, IPL, Cricket World Cup, travel seasons, festive periods and retention-focused segmentation.</li></ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Senior Manager, Growth &amp; Retention Marketing</div>
+            <div class="job-date">Nov 2020 – Oct 2022</div>
+          </div>
+          <div class="job-company">Loco (Esports &amp; Live Streaming), Bengaluru</div>
+          <div class="metrics-row">
+            <span class="metric-pill">DAU +54%</span>
+            <span class="metric-pill">MAU +77%</span>
+            <span class="metric-pill">ARPU +98%</span>
+            <span class="metric-pill">CAC -22%</span>
+          </div>
+          <ul class="job-bullets">
+            <li>Delivered 
+<span class="stat-inline">54% growth in DAU, 77% growth in MAU, and 113% increase in Average Concurrent Users</span>  within the first 3 months through structured lifecycle and engagement initiatives.</li>
+            <li>Reduced <span class="stat-inline">customer acquisition cost by 22% while increasing ARPU by 98%</span> through channel optimization, segmentation, and retention-focused acquisition strategies.</li><li>Built and owned brand engagement, lifecycle, and monetization strategy for one of India's fastest-growing gaming platforms. Designed "Loco Gold," a gamified rewards system improving LTV by <span class="stat-inline">157%</span>.</li><li>Built and launched “Loco Gold,” a gamified rewards ecosystem increasing <span class="stat-inline">engagement by 19%</span> and <span class="stat-inline">reducing churn by 10%</span>, by designing a monetization loops encouraging users to watch streams, participate in events, earn rewards, and redeem incentives through sustained engagement cycles.</li>
+            <li>Developed cohort-based engagement frameworks mapping user depth, viewing behavior, stream interaction, and monetization patterns across <span class="stat-inline">20+ audience segments</span>. Identified low-engagement cohorts and launched targeted retention interventions improving <span class="stat-inline">engagement depth by 27%</span>.</li><li>Scaled notification CTR from <span class="stat-inline">0.83% to 4.81%</span> using meme-led, culturally resonant communication aligned to esports audiences.</li><li>Managed ₹65L digital marketing budget across acquisition, influencer partnerships, and creator-led campaigns.</li>
+            <li>Ran rapid A/B experimentation across onboarding, push communication, retention incentives, and gamification mechanics. Built scalable CRM playbooks across millions of engagement events.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Growth Marketing Manager</div>
+            <div class="job-date">Nov 2019 – Nov 2020</div>
+          </div>
+          <div class="job-company">Wubba Lubba Dub Dub Pvt Ltd (Agency), Bengaluru</div>
+          <ul class="job-bullets">
+            <li>Led GTM and campaign strategy for brands including Discovery+, Xiaomi India, Myntra, Fevikwik, and Budweiser. Delivered <span class="stat-inline">152% sales growth</span> for a client within 60 days during COVID.</li>
+            <li>Conceptualized Budweiser's "Conquer2020" gaming initiative generating <span class="stat-inline">56M+ reach</span> and ~15M gameplay minutes. Built audience segmentation, performance campaign systems, and structured attribution reporting.</li>
+          <li>Conducted customer and market analysis converting insights into actionable campaign strategies and positioning frameworks. Managed end-to-end campaign execution including media planning, audience targeting, content distribution, analytics, and reporting, building structured reporting systems tracking CAC, engagement, CTR, conversion, retention, and campaign-level ROI.</li><li>Led meme-led and culture-driven growth campaigns improving organic engagement, campaign virality, and brand visibility, improving campaign conversion rates by 23% through CRM optimization, audience segmentation, lifecycle experimentation, and creative iteration.</li></ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Assistant Manager, Product Marketing</div>
+            <div class="job-date">Jun 2017 – Nov 2019</div>
+          </div>
+          <div class="job-company">Sundaram Finance Limited, Mumbai</div>
+          <ul class="job-bullets">
+            <li>Owned enterprise GTM, lifecycle marketing, and B2B relationship expansion for the corporate vehicle leasing business. Grew average AUM per lessee from <span class="stat-inline">₹1 Cr to ₹2.2 Cr</span> and delivered <span class="stat-inline">36% revenue growth</span>.</li>
+            <li>Built and managed end-to-end customer lifecycle programs across enterprise leasing clients, corporate partnerships, and vendor ecosystems Increasing <span class="stat-inline">customer lifetime value by 15%</span> by building enterprise customer segmentation systems based on fleet size, leasing tenure, utilization behavior, and expansion potential.</li>
+          <li>Maintained <span class="stat-inline">87% client retention</span> across enterprise leasing accounts. Built account-level reporting, segmentation systems, and sales enablement collateral for the B2B sales team.</li><li>Conducted market analysis and competitive benchmarking to improve positioning of leasing and financing offerings, and created structured engagement models for channel partners, vendors, and enterprise stakeholders improving coordination efficiency.</li></ul>
+        </div><div class="job">
+          <div class="job-header">
+            <div class="job-title">Growth Marketing Manager, Gamification</div>
+            <div class="job-date">May 2016 – Jun 2017</div>
+          </div>
+          <div class="job-company">Nterprise.IT</div>
+          <ul class="job-bullets">
+            <li>Led growth, onboarding, and user retention initiatives for digital platforms focused on adoption. Built gamified engagement systems with reward mechanics, milestone journeys, and behavioral nudges improving repeat usage and session frequency.</li>
+            <li>Ran structured A/B testing across onboarding flows, pricing structures, and engagement triggers. Managed roadmap coordination across Product, Design, and Engineering.</li>
+            <li>Built reporting systems tracking activation, retention, feature adoption, and churn windows. Introduced lifecycle-focused communication improving onboarding continuity at scale.</li>
+          </ul>
+        </div>
+
+        
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<button class="print-btn" onclick="window.print()">
+  <i class="ti ti-printer" aria-hidden="true"></i> Print / save as PDF
+</button>
+</body></html>
